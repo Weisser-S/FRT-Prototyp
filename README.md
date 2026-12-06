@@ -1,8 +1,8 @@
 # FRT-Prototyp: digitaler Functional-Reach-Test
 
-*Projektarbeit · 2026 · Embedded Systems / Medizintechnik*
+*Hochschulinterne Projektarbeit · Technische Hochschule Ulm (THU) · 2026 · Embedded Systems / Medizintechnik*
 
-> **Hinweis:** Dieses Repository stellt das Projekt vor. Der Quellcode liegt in einem privaten Repository. Einblick gebe ich gerne auf Anfrage.
+> **Hinweis:** Dieses Repository stellt das Projekt vor. Der Quellcode ist nicht öffentlich. Einblick gebe ich gerne auf Anfrage.
 
 <!-- Optional: Foto des Prototyps einfügen, z. B. ![FRT-Prototyp](bilder/frt-prototyp.jpg) -->
 
@@ -50,8 +50,10 @@ C++ · ESP32 · Arduino · PlatformIO · TFT_eSPI · WLAN-Accesspoint und Webser
 
 ## Hintergrund
 
-Das System baut auf einem mechanischen Vorgänger aus dem **MoSi-Projekt (Mobilität und Sicherheit im Alter)** auf und bildet die Grundlage für spätere Validierungsstudien im Physiotherapie-Studiengang.
+Das Projekt ist im Rahmen einer hochschulinternen Projektarbeit an der **Technischen Hochschule Ulm (THU)** entstanden. Es baut auf einem mechanischen Vorgänger aus dem **MoSi-Projekt (Mobilität und Sicherheit im Alter)** auf und bildet die Grundlage für spätere Validierungsstudien im Physiotherapie-Studiengang.
+
+**Konzeption und Umsetzung:** Simon Weisser
 
 ---
 
-© 2026 Simon Weisser. Alle Rechte vorbehalten.
+*Dieses Repository dient ausschließlich der Projektvorstellung. Quellcode, Schaltungsdetails und Projektunterlagen sind nicht öffentlich. Die Nutzungsrechte an den Projektergebnissen richten sich nach den Vereinbarungen der Projektarbeit mit der Technischen Hochschule Ulm.*
