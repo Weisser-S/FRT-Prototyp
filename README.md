@@ -54,7 +54,9 @@ Das Projekt ist im Rahmen einer hochschulinternen Projektarbeit an der **Technis
 
 **Team:** Projektarbeit im Team mit vier Studierenden
 
-**Mein Beitrag:** <!-- TODO: deine Aufgaben im Team, z. B. "Konzeption und Programmierung der Firmware des Messsystems" -->
+**Mein Beitrag:**
+- Entwicklung der Software des Messsystems: Erfassung und Auswertung der Messung, Bedienoberfläche auf dem Display und Datenexport
+- große Teile der Konstruktion des Messprozesses
 
 ---
 
