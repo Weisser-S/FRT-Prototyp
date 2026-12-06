@@ -35,7 +35,7 @@ flowchart LR
 
 **Patientenplattform:** überwacht parallel den Fersenkontakt. Hebt die Person während der Messung eine Ferse an, gibt das Gerät sofort einen Warnton aus. Das nimmt dem Physiotherapeuten die manuelle Beobachtung ab.
 
-## Was ich umgesetzt habe
+## Was im Projekt umgesetzt wurde
 
 - Firmware in C++, modular aufgebaut und über eine **Zustandsmaschine** gesteuert (Messen, Anzeigen, Patientenhistorie)
 - Sensorauswertung per **Interrupt** und automatisches Messende bei Stillstand oder Richtungswechsel
@@ -52,7 +52,9 @@ C++ · ESP32 · Arduino · PlatformIO · TFT_eSPI · WLAN-Accesspoint und Webser
 
 Das Projekt ist im Rahmen einer hochschulinternen Projektarbeit an der **Technischen Hochschule Ulm (THU)** entstanden. Es baut auf einem mechanischen Vorgänger aus dem **MoSi-Projekt (Mobilität und Sicherheit im Alter)** auf und bildet die Grundlage für spätere Validierungsstudien im Physiotherapie-Studiengang.
 
-**Konzeption und Umsetzung:** Simon Weisser
+**Team:** Projektarbeit im Team mit vier Studierenden
+
+**Mein Beitrag:** <!-- TODO: deine Aufgaben im Team, z. B. "Konzeption und Programmierung der Firmware des Messsystems" -->
 
 ---
 
