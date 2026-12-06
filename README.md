@@ -2,7 +2,7 @@
 
 *Hochschulinterne Projektarbeit · Technische Hochschule Ulm (THU) · 2026 · Embedded Systems / Medizintechnik*
 
-> **Hinweis:** Dieses Repository stellt das Projekt vor. Der Quellcode ist nicht öffentlich. Einblick gebe ich gerne auf Anfrage.
+> **Hinweis:** Dieses Repository stellt das Projekt vor. Der Quellcode ist nicht öffentlich. Einblick in den Code gebe ich gerne auf Anfrage.
 
 <!-- Optional: Foto des Prototyps einfügen, z. B. ![FRT-Prototyp](bilder/frt-prototyp.jpg) -->
 
